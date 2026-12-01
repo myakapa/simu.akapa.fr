@@ -269,13 +269,13 @@
   "p": [
    "Ce comparateur calcule le coût total d’une voiture en Martinique sur la durée où vous comptez la garder, pour quatre formules : achat comptant, crédit, LOA et LLD. Il est préréglé avec les prix maximums des carburants fixés chaque mois par arrêté préfectoral, le tarif réglementé de l’électricité d’EDF Martinique et le tarif du cheval fiscal décidé par la Collectivité territoriale de Martinique. Prix du véhicule, kilométrage, loyers et valeur de reprise restent à saisir d’après les offres que vous avez reçues.",
    "Pour passer de la simulation à une offre réelle, un seul concessionnaire ou loueur implanté en Martinique reçoit votre demande, simulation jointe, et vous rappelle sous 48 heures. Vous pouvez alors comparer son prix, son loyer et sa valeur de reprise aux hypothèses du simulateur.",
-   "Au 1er octobre 2026, les prix maximums sont de 2,10 € le litre de sans-plomb et de 2,27 € le litre de gazole, contre 1,90 € et 2,08 € en septembre : ils changent chaque mois et ont fortement monté en 2026 (moyennes 2025 : 1,80 € et 1,70 €). Le kWh du tarif réglementé coûte 18,96 c€ TTC en option base 3 ou 6 kVA depuis le 1er août 2026. Le cheval fiscal est à 53 € depuis le 1er juillet 2025, contre 30 € auparavant. En 2025, l’électrique a représenté 6 % des ventes de véhicules neufs et l’hybride 42 % (IEDOM)."
+   "Au 1er décembre 2026, les prix maximums sont de 1,79 € le litre de sans-plomb et de 2,07 € le litre de gazole, en baisse sur un mois : ils changent chaque mois (moyennes 2025 : 1,80 € et 1,70 €). Le kWh du tarif réglementé coûte 18,96 c€ TTC en option base 3 ou 6 kVA depuis le 1er août 2026. Le cheval fiscal est à 53 € depuis le 1er juillet 2025, contre 30 € auparavant. En 2025, l’électrique a représenté 6 % des ventes de véhicules neufs et l’hybride 42 % (IEDOM)."
   ],
-  "sources": "Sources : préfecture de la Martinique, prix maximums des carburants au 1er octobre 2026 (relayés par RCI) ; EDF Martinique, tarif bleu au 1er août 2026 ; IEDOM, rapport annuel Martinique 2025 ; service-public.gouv.fr, certificat d’immatriculation.",
+  "sources": "Sources : préfecture de la Martinique, prix maximums des carburants au 1er décembre 2026 (relayés par Martinique La 1ère et ETV) ; EDF Martinique, tarif bleu au 1er août 2026 ; IEDOM, rapport annuel Martinique 2025 ; service-public.gouv.fr, certificat d’immatriculation.",
   "reperes": [
    [
     "Carburants",
-    "au 1er octobre 2026 : sans-plomb 2,10 €/L, gazole 2,27 €/L (prix maximums)"
+    "au 1er décembre 2026 : sans-plomb 1,79 €/L, gazole 2,07 €/L (prix maximums)"
    ],
    [
     "Carte grise",

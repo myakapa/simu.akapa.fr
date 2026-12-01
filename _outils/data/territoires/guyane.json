@@ -269,17 +269,17 @@
   "p": [
    "Ce simulateur compare quatre façons de rouler en Guyane — achat comptant, achat à crédit, location avec option d’achat et location longue durée — sur la durée pendant laquelle vous comptez garder le véhicule. Il est préréglé avec les prix maximums des carburants fixés par arrêté préfectoral et le tarif de l’électricité d’EDF Guyane. La TVA ne s’applique pas en Guyane, y compris sur les véhicules ; la fiscalité locale passe par l’octroi de mer, voté par l’Assemblée de Guyane.",
    "Les loyers et la valeur de reprise proposés sont des hypothèses, pas des offres. Pour obtenir un chiffrage réel, laissez vos coordonnées : un seul concessionnaire ou loueur implanté en Guyane reçoit votre demande, simulation jointe, et vous rappelle sous 48 heures avec une proposition adaptée à votre kilométrage et à votre budget.",
-   "Au 1er octobre 2026, les prix maximums sont de 2,21 € le litre de sans-plomb et de 2,37 € le litre de gazole, soit 19 centimes de plus en un mois ; ils sont révisés chaque mois par arrêté préfectoral, et le gazole est désormais plus cher que l’essence. Pour un véhicule électrique, le kWh du tarif Bleu d’EDF Guyane coûte 19,05 c€ TTC en option Base depuis le 1er août 2026. Selon le rapport annuel 2024 de l’IEDOM, le réseau routier compte 2 159 km, dont un seul axe littoral d’environ 450 km de Saint-Laurent-du-Maroni à Saint-Georges, et 57,6 % des ménages étaient équipés d’une automobile en 2021."
+   "Au 1er décembre 2026, les prix maximums sont de 1,91 € le litre de sans-plomb et de 2,20 € le litre de gazole, en baisse sur un mois ; ils sont révisés chaque mois par arrêté préfectoral, et le gazole reste plus cher que l’essence. Pour un véhicule électrique, le kWh du tarif Bleu d’EDF Guyane coûte 19,05 c€ TTC en option Base depuis le 1er août 2026. Selon le rapport annuel 2024 de l’IEDOM, le réseau routier compte 2 159 km, dont un seul axe littoral d’environ 450 km de Saint-Laurent-du-Maroni à Saint-Georges, et 57,6 % des ménages étaient équipés d’une automobile en 2021."
   ],
-  "sources": "Sources : arrêté préfectoral des prix des carburants au 1er octobre 2026 (relayé par France-Guyane et KaribInfo) ; EDF Guyane, tarif Bleu résidentiel au 1er août 2026 ; IEDOM, rapport annuel 2024 ; BOFiP, BOI-TVA-GEO-20.",
+  "sources": "Sources : arrêté préfectoral des prix des carburants au 1er décembre 2026 (relayé par France-Guyane) ; EDF Guyane, tarif Bleu résidentiel au 1er août 2026 ; IEDOM, rapport annuel 2024 ; BOFiP, BOI-TVA-GEO-20.",
   "reperes": [
    [
     "Sans-plomb",
-    "2,21 €/L au 1er octobre 2026, prix maximum révisé chaque mois"
+    "1,91 €/L au 1er décembre 2026, prix maximum révisé chaque mois"
    ],
    [
     "Gazole",
-    "2,37 €/L au 1er octobre 2026, prix maximum révisé chaque mois"
+    "2,20 €/L au 1er décembre 2026, prix maximum révisé chaque mois"
    ],
    [
     "Électricité",
@@ -287,6 +287,6 @@
    ]
   ],
   "faq_q": "Essence, diesel ou électrique : que change le prix de l’énergie en Guyane ?",
-  "faq_a": "Au 1er octobre 2026, le sans-plomb est plafonné à 2,21 €/L et le gazole à 2,37 €/L ; ces prix, fixés par arrêté préfectoral, changent chaque mois, et le gazole est passé au-dessus de l’essence. L’électricité du tarif Bleu d’EDF Guyane est à 19,05 c€/kWh TTC en option Base depuis le 1er août 2026. Avec les consommations par défaut du simulateur (6,5 L ou 17 kWh aux 100 km), cela représente environ 14,40 € aux 100 km en essence contre environ 3,20 € en électrique. Remplacez ces hypothèses par les vôtres, et gardez en tête qu’en 2024 l’électricité guyanaise a été produite à 56 % par des centrales thermiques."
+  "faq_a": "Au 1er décembre 2026, le sans-plomb est plafonné à 1,91 €/L et le gazole à 2,20 €/L ; ces prix, fixés par arrêté préfectoral, changent chaque mois, et le gazole reste au-dessus de l’essence. L’électricité du tarif Bleu d’EDF Guyane est à 19,05 c€/kWh TTC en option Base depuis le 1er août 2026. Avec les consommations par défaut du simulateur (6,5 L ou 17 kWh aux 100 km), cela représente environ 12,40 € aux 100 km en essence contre environ 3,20 € en électrique. Remplacez ces hypothèses par les vôtres, et gardez en tête qu’en 2024 l’électricité guyanaise a été produite à 56 % par des centrales thermiques."
  }
 }

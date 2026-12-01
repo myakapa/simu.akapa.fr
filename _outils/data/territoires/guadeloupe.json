@@ -269,17 +269,17 @@
   "p": [
    "En Guadeloupe, 72,2 % des ménages ont au moins une voiture (recensement 2023) et la voiture individuelle assure 72 % de leurs déplacements : le choix entre achat et location pèse sur le budget pendant des années. Ce simulateur compare l’achat comptant, le crédit, la LOA et la LLD en coût total de possession, avec les paramètres du territoire : prix maximums des carburants fixés chaque mois par arrêté préfectoral, tarif réglementé de l’électricité et taxe régionale sur le certificat d’immatriculation.",
    "Le loyer d’une LOA ou d’une LLD, la valeur de reprise et les remises dépendent du modèle et du stock disponible sur l’île : seule une offre écrite permet de comparer. Laissez vos coordonnées : votre demande est transmise à un seul concessionnaire ou loueur implanté en Guadeloupe, qui vous rappelle sous 48 heures avec votre simulation jointe.",
-   "Les repères du moment : au 1er octobre 2026, le prix maximum est de 2,12 € le litre de sans-plomb et de 2,28 € le litre de gazole, contre 1,82 € et 1,72 € en moyenne en 2025 ; ces prix sont révisés chaque mois, actualisez le vôtre. Le kWh du tarif réglementé coûte 18,89 c€ TTC au 1er août 2026 (option base, 3 et 6 kVA). Selon l’IEDOM, le prix moyen d’un véhicule neuf est passé d’environ 19 000 € en 2019 à près de 27 000 € en 2025, et 12 258 voitures particulières neuves ont été immatriculées en 2025, soit 12,2 % de moins qu’en 2024."
+   "Les repères du moment : au 1er décembre 2026, le prix maximum est de 1,80 € le litre de sans-plomb et de 2,07 € le litre de gazole, contre 1,82 € et 1,72 € en moyenne en 2025 ; ces prix sont révisés chaque mois, actualisez le vôtre. Le kWh du tarif réglementé coûte 18,89 c€ TTC au 1er août 2026 (option base, 3 et 6 kVA). Selon l’IEDOM, le prix moyen d’un véhicule neuf est passé d’environ 19 000 € en 2019 à près de 27 000 € en 2025, et 12 258 voitures particulières neuves ont été immatriculées en 2025, soit 12,2 % de moins qu’en 2024."
   ],
-  "sources": "Sources : prix maximums des carburants au 1er octobre 2026 présentés en préfecture (Guadeloupe La 1ère) ; OREC, bilan de l’énergie 2025 ; EDF Archipel Guadeloupe, tarif bleu résidentiel au 1er août 2026 ; IEDOM, rapport annuel économique de la Guadeloupe 2025 ; INSEE, recensement 2023 ; Sy.MEG.",
+  "sources": "Sources : prix maximums des carburants au 1er décembre 2026 présentés en préfecture (Guadeloupe La 1ère, ETV) ; OREC, bilan de l’énergie 2025 ; EDF Archipel Guadeloupe, tarif bleu résidentiel au 1er août 2026 ; IEDOM, rapport annuel économique de la Guadeloupe 2025 ; INSEE, recensement 2023 ; Sy.MEG.",
   "reperes": [
    [
     "Sans-plomb",
-    "2,12 €/L au 1er octobre 2026, prix maximum révisé chaque mois"
+    "1,80 €/L au 1er décembre 2026, prix maximum révisé chaque mois"
    ],
    [
     "Gazole",
-    "2,28 €/L au 1er octobre 2026, prix maximum révisé chaque mois"
+    "2,07 €/L au 1er décembre 2026, prix maximum révisé chaque mois"
    ],
    [
     "Électricité",
@@ -287,6 +287,6 @@
    ]
   ],
   "faq_q": "Une voiture électrique est-elle un bon choix en Guadeloupe ?",
-  "faq_a": "Pour l’énergie, comparez deux prix : 18,89 c€ TTC le kWh au tarif réglementé (1er août 2026) pour une recharge à domicile, et 2,12 € le litre de sans-plomb au 1er octobre 2026 ; le simulateur en tire le coût sur la durée. Le marché reste prudent : selon l’IEDOM, les voitures électriques représentaient 6,5 % des immatriculations au premier trimestre 2025, contre 9,8 % un an plus tôt, quand hybrides et électriques réunis atteignaient 40,9 % des ventes. Vérifiez avant de signer que vous pourrez recharger chez vous ou au travail : le syndicat d’énergie Sy.MEG visait 120 stations publiques fin 2025. Faites enfin confirmer par écrit toute aide ou exonération annoncée par le vendeur."
+  "faq_a": "Pour l’énergie, comparez deux prix : 18,89 c€ TTC le kWh au tarif réglementé (1er août 2026) pour une recharge à domicile, et 1,80 € le litre de sans-plomb au 1er décembre 2026 ; le simulateur en tire le coût sur la durée. Le marché reste prudent : selon l’IEDOM, les voitures électriques représentaient 6,5 % des immatriculations au premier trimestre 2025, contre 9,8 % un an plus tôt, quand hybrides et électriques réunis atteignaient 40,9 % des ventes. Vérifiez avant de signer que vous pourrez recharger chez vous ou au travail : le syndicat d’énergie Sy.MEG visait 120 stations publiques fin 2025. Faites enfin confirmer par écrit toute aide ou exonération annoncée par le vendeur."
  }
 }

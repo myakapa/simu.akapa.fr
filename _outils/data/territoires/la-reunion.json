@@ -269,13 +269,13 @@
   "p": [
    "Le simulateur compare quatre façons de financer une voiture à La Réunion (achat comptant, crédit, LOA, LLD) sur le coût total de possession : financement, énergie, entretien, assurance et carte grise, moins la valeur de revente. Il est préréglé avec les prix réglementés des carburants à La Réunion, le tarif de l’électricité d’EDF Réunion et la taxe régionale sur la carte grise. Pour le prix du véhicule et les loyers de LOA ou de LLD, nous n’avons trouvé aucune référence locale fiable : saisissez ceux de vos devis.",
    "Un loyer affiché ne se compare qu’à un devis réel. Laissez vos coordonnées : nous transmettons votre demande à un seul concessionnaire ou loueur implanté à La Réunion, qui vous rappelle sous 48 heures, votre simulation jointe, pour vous proposer une offre chiffrée (prix, reprise, loyer, kilométrage) que vous pourrez reporter dans le simulateur.",
-   "Au 1er octobre 2026, le sans-plomb est à 2,00 € le litre et le gazole à 1,80 € à La Réunion : ces prix, fixés chaque mois par le préfet et identiques dans toutes les stations, étaient de 1,83 € et 1,68 € en septembre. La recharge à domicile revient à 19,48 c€ le kWh TTC en option Base depuis le 1er août 2026 (EDF Réunion). La carte grise coûte 60 € par cheval fiscal depuis le 1er janvier 2026. Fin 2024, l’île comptait 14 102 voitures électriques, soit 3,5 % du parc (DEAL, Observatoire Énergie Réunion)."
+   "Au 1er décembre 2026, le sans-plomb est à 1,82 € le litre et le gazole à 1,62 € à La Réunion : ces prix, fixés chaque mois par le préfet et identiques dans toutes les stations, sont en baisse sur un mois. La recharge à domicile revient à 19,48 c€ le kWh TTC en option Base depuis le 1er août 2026 (EDF Réunion). La carte grise coûte 60 € par cheval fiscal depuis le 1er janvier 2026. Fin 2024, l’île comptait 14 102 voitures électriques, soit 3,5 % du parc (DEAL, Observatoire Énergie Réunion)."
   ],
-  "sources": "Sources : prix préfectoraux des carburants d’octobre 2026, relayés par Réunion La 1ère et Imaz Press ; EDF Réunion, Tarif Bleu résidentiel au 1er août 2026 ; Réunion La 1ère pour la taxe régionale 2026 ; DEAL Réunion, bilan des immatriculations 2024 ; Observatoire Énergie Réunion.",
+  "sources": "Sources : prix préfectoraux des carburants de décembre 2026, relayés par Réunion La 1ère et Carbu.fr ; EDF Réunion, Tarif Bleu résidentiel au 1er août 2026 ; Réunion La 1ère pour la taxe régionale 2026 ; DEAL Réunion, bilan des immatriculations 2024 ; Observatoire Énergie Réunion.",
   "reperes": [
    [
     "Carburants",
-    "sans-plomb 2,00 €/L, gazole 1,80 €/L en octobre 2026, révisés chaque mois"
+    "sans-plomb 1,82 €/L, gazole 1,62 €/L en décembre 2026, révisés chaque mois"
    ],
    [
     "Carte grise",
@@ -287,6 +287,6 @@
    ]
   ],
   "faq_q": "Une voiture électrique revient-elle moins cher à l’usage à La Réunion ?",
-  "faq_a": "En énergie, oui, aux prix d’octobre 2026. Avec l’hypothèse de l’Observatoire Énergie Réunion (15 kWh aux 100 km) et un kWh à 19,48 c€ TTC en option Base, 100 km coûtent environ 2,92 € en recharge à domicile ; une essence qui consomme 6,5 L aux 100 km (hypothèse du simulateur) revient à 13,00 € avec un sans-plomb à 2,00 € le litre. Ce calcul indicatif ne dit rien du prix d’achat : le taux d’octroi de mer d’un véhicule, surtout électrique, se vérifie auprès du vendeur, et nous n’avons trouvé aucune aide régionale à l’achat. Vérifiez aussi vos possibilités de recharge : sur 851 prises publiques relevées en juillet 2025, 572 fonctionnaient (Observatoire Énergie Réunion)."
+  "faq_a": "En énergie, oui, aux prix de décembre 2026. Avec l’hypothèse de l’Observatoire Énergie Réunion (15 kWh aux 100 km) et un kWh à 19,48 c€ TTC en option Base, 100 km coûtent environ 2,92 € en recharge à domicile ; une essence qui consomme 6,5 L aux 100 km (hypothèse du simulateur) revient à 11,83 € avec un sans-plomb à 1,82 € le litre. Ce calcul indicatif ne dit rien du prix d’achat : le taux d’octroi de mer d’un véhicule, surtout électrique, se vérifie auprès du vendeur, et nous n’avons trouvé aucune aide régionale à l’achat. Vérifiez aussi vos possibilités de recharge : sur 851 prises publiques relevées en juillet 2025, 572 fonctionnaient (Observatoire Énergie Réunion)."
  }
 }
